@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — Your Name</title>
+  <style>
+    :root{
+      --bg:#f7f8fb; --card:#ffffff; --muted:#6b7280; --accent:#0f172a;
+      --primary: #0b5fff;
+      --radius:12px; --gap:18px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--accent);}
+    .container{max-width:900px;margin:28px auto;padding:28px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:0 6px 18px rgba(12,14,20,0.07);padding:26px}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:var(--gap)}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:92px;height:92px;border-radius:14px;flex-shrink:0;overflow:hidden;background:linear-gradient(135deg,var(--primary),#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:34px}
+    h1{margin:0;font-size:22px}
+    .sub{color:var(--muted);font-size:14px;margin-top:6px}
+
+    .section{margin-top:18px}
+    .section h2{font-size:15px;margin:0 0 12px 0}
+    .meta{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+
+    /* Experience / Education list */
+    .item{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(12,14,20,0.01),transparent);margin-bottom:10px}
+    .item .title{display:flex;justify-content:space-between;align-items:flex-start}
+    .job{font-weight:600}
+    .company{color:var(--muted);font-size:13px}
+    .item p{margin:8px 0 0 0;color:#333;font-size:14px;line-height:1.45}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:#eef2ff;padding:6px 10px;border-radius:999px;font-size:13px}
+
+    /* Right column */
+    .right{padding-left:18px}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .contact-list a{color:var(--muted);text-decoration:none;font-size:14px}
+    .progress{height:8px;background:#eee;border-radius:999px;overflow:hidden}
+    .progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--primary),#7c3aed);}
+
+    /* Print-friendly */
+    @media print{
+      body{background:white}
+      .container{max-width:100%;margin:0;padding:0}
+      .card{box-shadow:none}
+      .grid{grid-template-columns:1fr 300px}
+    }
+
+    /* Responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr;}
+      .right{padding-left:0;margin-top:18px}
+      .avatar{width:78px;height:78px;font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="grid">
+        <main>
+          <header>
+            <div class="avatar">YN</div>
+            <div>
+              <h1>Your Name</h1>
+              <div class="sub">Frontend Developer • React &amp; TypeScript • Open-source contributor</div>
+              <div class="meta" style="margin-top:8px">
+                <div>Location — City, Country</div>
+                <div>·</div>
+                <div>Open to: Full-time / Freelance</div>
+              </div>
+            </div>
+          </header>
+
+          <section class="section">
+            <h2>Summary</h2>
+            <p style="margin:0;color:#333;line-height:1.6">Product-focused software engineer with 3+ years building responsive web apps and design systems. I enjoy turning complex UX problems into clean, accessible interfaces and shipping high-quality code. Experienced with React, TypeScript, testing, and CI/CD.</p>
+          </section>
+
+          <section class="section">
+            <h2>Experience</h2>
+            <article class="item">
+              <div class="title">
+                <div>
+                  <div class="job">Senior Frontend Engineer</div>
+                  <div class="company">Awesome Inc — March 2022 — Present</div>
+                </div>
+                <div class="meta">Remote</div>
+              </div>
+              <p>Led migration of a legacy monolith to a component-driven React app. Reduced bundle size by 28% and improved Lighthouse performance scores across key pages. Mentored two junior engineers.</p>
+            </article>
+
+            <article class="item">
+              <div class="title">
+                <div>
+                  <div class="job">Frontend Engineer</div>
+                  <div class="company">Startup Co — Jul 2020 — Feb 2022</div>
+                </div>
+                <div class="meta">On-site</div>
+              </div>
+              <p>Built user-facing dashboards and implemented feature flags, A/B testing, and accessibility improvements which increased activation by 12%.</p>
+            </article>
+          </section>
+
+          <section class="section">
+            <h2>Projects</h2>
+            <article class="item">
+              <div class="title">
+                <div>
+                  <div class="job">Design System (open-source)</div>
+                  <div class="company">GitHub / Personal</div>
+                </div>
+                <div class="meta">React • Storybook • 1.2k⭐</div>
+              </div>
+              <p>Created a lightweight component library with accessible primitives, automated visual tests, and release scripts for multi-package publishing.</p>
+            </article>
+          </section>
+
+          <section class="section">
+            <h2>Education</h2>
+            <article class="item">
+              <div class="title">
+                <div>
+                  <div class="job">B.Tech — Computer Science</div>
+                  <div class="company">Your University — 2016 — 2020</div>
+                </div>
+                <div class="meta">CGPA: 8.2/10</div>
+              </div>
+            </article>
+          </section>
+        </main>
+
+        <aside class="right">
+          <div class="section">
+            <h2>Contact</h2>
+            <div class="contact-list">
+              <a href="mailto:you@example.com">you@example.com</a>
+              <a href="tel:+911234567890">+91 12345 67890</a>
+              <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener">linkedin.com/in/yourprofile</a>
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener">github.com/yourusername</a>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>Skills</h2>
+            <div class="skills">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Testing</span>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>Languages</h2>
+            <div style="font-size:14px;color:var(--muted)">
+              <div style="margin-bottom:8px">English — Professional</div>
+              <div>Hindi — Native</div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h2>Skills — Proficiency</h2>
+            <div style="margin-top:8px">
+              <div style="font-size:13px;margin-bottom:6px">React</div>
+              <div class="progress" aria-hidden><i style="width:85%"></i></div>
+              <div style="font-size:13px;margin:10px 0 6px">TypeScript</div>
+              <div class="progress" aria-hidden><i style="width:75%"></i></div>
+              <div style="font-size:13px;margin:10px 0 6px">CSS / Accessibility</div>
+              <div class="progress" aria-hidden><i style="width:70%"></i></div>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+
+      <footer style="margin-top:22px;text-align:center;color:var(--muted);font-size:13px">Tip: Edit the text, replace initials in the avatar, and press Ctrl+P (or Cmd+P) to print/save as PDF.</footer>
+    </div>
+  </div>
+</body>
+</html>
